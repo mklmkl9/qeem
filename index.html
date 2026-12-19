@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غيم السراه للمقاولات العامة | مقاولات ومواد بناء بالنماص</title>
+    <meta name="description" content="مؤسسة غيم السراه للمقاولات العامة وسوق مواد البناء في النماص - طريق الملك فيصل. شريكك الموثوق في البناء والتشييد والترميم وتوفير مواد البناء.">
+
+    <!-- خط IBM Plex Sans Arabic و Cairo من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- مكتبة الأيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- إعدادات الألوان والخطوط المخصصة بنسبة 60-30-10 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F5F0DF',      /* 60% خلفية كريمية دافئة */
+                        creamLight: '#FAF8F1',
+                        slateDark: '#1E293B',  /* 30% أزرق بترولي داكن / كحلي فحمي */
+                        slateDeep: '#0F172A',
+                        amberGold: '#C88A3B',  /* 10% عنبر ذهبي / برونزي */
+                        amberHover: '#B0762D',
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        sans: ['IBM Plex Sans Arabic', 'Cairo', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(30, 41, 59, 0.08)',
+                        'card': '0 15px 35px -10px rgba(30, 41, 59, 0.12)',
+                        'gold': '0 10px 25px -5px rgba(200, 138, 59, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات إضافية ناعمة وحركات انسيابية */
+        body {
+            background-color: #FAF8F1;
+            color: #1E293B;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        /* تأثير الظهور عند التمرير */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* خلفية هندسية معمارية خفيفة */
+        .arch-pattern {
+            background-image: radial-gradient(rgba(200, 138, 59, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* زر الواتساب العائم بنبض هادئ */
+        @keyframes softPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+            70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: softPulse 2.4s infinite;
+        }
+
+        /* تدرج الهيرو المعماري */
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.92) 0%, rgba(30, 41, 59, 0.82) 55%, rgba(200, 138, 59, 0.25) 100%),
+                        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amberGold selection:text-white">
+
+    <!-- 1. شريط التنقل العلوي الثابت (Sticky Navbar) -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-cream shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- الشعار النصي الأنيق مع أيقونة معمارية -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-slateDark flex items-center justify-center shadow-md group-hover:bg-amberGold transition-colors duration-300">
+                        <svg class="w-6 h-6 text-cream" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 21h18"/>
+                            <path d="M5 21V7l7-4 7 4v14"/>
+                            <path d="M9 21v-6h6v6"/>
+                            <path d="M9 9h.01M15 9h.01M9 12h.01M15 12h.01"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-xl text-slateDark leading-none tracking-tight">غيم السراه</span>
+                        <span class="text-[11px] font-medium text-amberGold mt-1">للمقاولات العامة ومواد البناء</span>
+                    </div>
+                </a>
+
+                <!-- روابط الأقسام لسطح المكتب -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slateDark/85">
+                    <a href="#home" class="hover:text-amberGold transition-colors">الرئيسية</a>
+                    <a href="#about" class="hover:text-amberGold transition-colors">مميزاتنا</a>
+                    <a href="#services" class="hover:text-amberGold transition-colors">خدماتنا</a>
+                    <a href="#materials" class="hover:text-amberGold transition-colors">مواد البناء</a>
+                    <a href="#reviews" class="hover:text-amberGold transition-colors">آراء العملاء</a>
+                    <a href="#contact" class="hover:text-amberGold transition-colors">تواصل معنا</a>
+                </nav>
+
+                <!-- أزرار الإجراء السريع + قائمة الجوال -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-amberGold hover:bg-amberHover text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-gold transition-all duration-300 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-file-signature"></i>
+                        <span>اطلب عرض سعر</span>
+                    </a>
+
+                    <!-- زر القائمة للجوال -->
+                    <button id="mobile-menu-btn" aria-label="فتح القائمة" class="md:hidden p-2.5 rounded-xl bg-cream/70 text-slateDark hover:bg-cream transition-colors">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للجوال -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-cream px-4 py-4 shadow-lg">
+            <div class="flex flex-col space-y-2 text-sm font-semibold text-slateDark">
+                <a href="#home" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">الرئيسية</a>
+                <a href="#about" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">مميزاتنا</a>
+                <a href="#services" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">خدماتنا في المقاولات</a>
+                <a href="#materials" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">سوق مواد البناء</a>
+                <a href="#reviews" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">آراء العملاء</a>
+                <a href="#contact" class="mobile-link px-4 py-3 rounded-xl hover:bg-cream/60 transition-colors">موقعنا وتواصل معنا</a>
+                <a href="tel:0556567153" class="mt-2 flex items-center justify-center gap-2 bg-slateDark text-white py-3 rounded-xl font-bold">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span dir="ltr">055 656 7153</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. القسم الرئيسي (Hero Section) -->
+    <section id="home" class="hero-bg relative min-h-[92vh] flex items-center pt-28 pb-16 overflow-hidden">
+        <!-- لمسة ضوئية معمارية -->
+        <div class="absolute inset-0 bg-gradient-to-t from-slateDeep via-transparent to-transparent opacity-80"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-8 text-white">
+                    <!-- شارة تقييم 5.0 نجوم على خرائط جوجل -->
+                    <div class="inline-flex flex-wrap items-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-2 mb-6">
+                        <div class="flex items-center text-amber-400 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-sm font-bold text-cream">5.0 نجوم على خرائط جوجل</span>
+                        <span class="text-white/40">|</span>
+                        <span class="text-xs text-white/85 flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-amberGold"></i>
+                            طريق الملك فيصل، النماص
+                        </span>
+                    </div>
+
+                    <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-black leading-tight sm:leading-[1.2] mb-6">
+                        غيم السراه للمقاولات العامة
+                        <span class="block text-amberGold mt-2 text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold">
+                            شريكك الموثوق في البناء ومواد التشييد بالنماص
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-cream/90 leading-relaxed max-w-2xl mb-8">
+                        نجمع بين الدقة الهندسية في تنفيذ المشاريع والمباني، وتوفير أجود مواد البناء والتشييد بأسعار منافسة. نخدم أهالي النماص والمنطقة الجنوبية بمصداقية والتزام تام بالمواعيد.
+                    </p>
+
+                    <!-- أزرار تفاعلية -->
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%BA%D9%8A%D9%85%20%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%87%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-amberGold hover:bg-amberHover text-white font-bold px-7 py-4 rounded-2xl shadow-gold transition-all duration-300 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>تواصل عبر واتساب</span>
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/25 font-bold px-7 py-4 rounded-2xl transition-all duration-300">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <span>استعراض الخدمات</span>
+                        </a>
+                        <a href="tel:0556567153" class="inline-flex items-center justify-center gap-2 text-cream hover:text-amberGold font-semibold px-4 py-3 transition-colors">
+                            <i class="fa-solid fa-phone-flip text-amberGold"></i>
+                            <span dir="ltr">055 656 7153</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- بطاقة معلومات سريعة في الهيرو -->
+                <div class="lg:col-span-4 hidden lg:block">
+                    <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-7 text-white shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-5">
+                            <span class="font-heading font-bold text-lg text-cream">معلومات الوصول السريع</span>
+                            <span class="w-9 h-9 rounded-xl bg-amberGold/20 text-amberGold flex items-center justify-center">
+                                <i class="fa-solid fa-building-shield"></i>
+                            </span>
+                        </div>
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-map-location-dot text-amberGold mt-1 text-base"></i>
+                                <div>
+                                    <p class="font-bold text-cream">العنوان</p>
+                                    <p class="text-white/80 mt-0.5">طريق الملك فيصل، النماص 67388</p>
+                                    <p class="text-xs text-amberGold/90 mt-0.5" dir="ltr">Plus Code: 44X7+5M</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-clock text-amberGold mt-1 text-base"></i>
+                                <div>
+                                    <p class="font-bold text-cream">ساعات العمل</p>
+                                    <p class="text-white/80 mt-0.5">يفتح يوم الأحد الساعة 7:30 صباحاً</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-quote-right text-amberGold mt-1 text-base"></i>
+                                <div>
+                                    <p class="font-bold text-cream">شهادة عملائنا</p>
+                                    <p class="text-white/85 italic mt-0.5">"تعامل طيب وصادقين"</p>
+                                    <p class="text-xs text-white/60 mt-1">— Aboodykhoja Khoja (5.0 ⭐)</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="https://maps.google.com/?q=44X7%2B5M+النماص" target="_blank" rel="noopener noreferrer" class="mt-6 w-full flex items-center justify-center gap-2 bg-white text-slateDark hover:bg-cream font-bold py-3 rounded-xl transition-colors">
+                            <i class="fa-solid fa-diamond-turn-right text-amberGold"></i>
+                            <span>الاتجاهات عبر خرائط جوجل</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. قسم "من نحن / مميزاتنا" -->
+    <section id="about" class="py-20 bg-creamLight arch-pattern relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="inline-block text-amberGold font-bold text-sm bg-cream px-4 py-1.5 rounded-full mb-3">لماذا غيم السراه؟</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slateDark mb-4">أساس متين من الثقة والجودة العالية</h2>
+                <p class="text-slateDark/75 text-base sm:text-lg leading-relaxed">
+                    نؤمن أن كل مشروع بناء هو استثمار للمستقبل، لذلك نضع المصداقية وجودة المواد والالتزام بالمواعيد في مقدمة أولوياتنا لخدمة أهالي النماص والمنطقة الجنوبية.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- ميزة 1 -->
+                <div class="bg-white rounded-3xl p-7 shadow-soft border border-cream hover:border-amberGold/40 hover:-translate-y-1.5 transition-all duration-300 reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-cream flex items-center justify-center text-amberGold text-2xl mb-5">
+                        <i class="fa-solid fa-handshake-simple"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-slateDark mb-2">المصداقية والأمانة</h3>
+                    <p class="text-slateDark/70 text-sm leading-relaxed">شفافية كاملة في التسعير والمواصفات الفنية، وتعامل طيب يبني علاقة ثقة طويلة الأمد مع عملائنا.</p>
+                </div>
+
+                <!-- ميزة 2 -->
+                <div class="bg-white rounded-3xl p-7 shadow-soft border border-cream hover:border-amberGold/40 hover:-translate-y-1.5 transition-all duration-300 reveal" style="transition-delay: 80ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-slateDark flex items-center justify-center text-cream text-2xl mb-5">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-slateDark mb-2">الالتزام بالمواعيد</h3>
+                    <p class="text-slateDark/70 text-sm leading-relaxed">جداول زمنية واضحة لتسليم مراحل البناء وتوريد مواد التشطيب في الوقت المتفق عليه دون تأخير.</p>
+                </div>
+
+                <!-- ميزة 3 -->
+                <div class="bg-white rounded-3xl p-7 shadow-soft border border-cream hover:border-amberGold/40 hover:-translate-y-1.5 transition-all duration-300 reveal" style="transition-delay: 160ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-cream flex items-center justify-center text-amberGold text-2xl mb-5">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-slateDark mb-2">جودة المواد</h3>
+                    <p class="text-slateDark/70 text-sm leading-relaxed">توفير مواد بناء مطابقة للمواصفات السعودية وكود البناء لضمان استدامة وصلابة المنشآت.</p>
+                </div>
+
+                <!-- ميزة 4 -->
+                <div class="bg-white rounded-3xl p-7 shadow-soft border border-cream hover:border-amberGold/40 hover:-translate-y-1.5 transition-all duration-300 reveal" style="transition-delay: 240ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-slateDark flex items-center justify-center text-cream text-2xl mb-5">
+                        <i class="fa-solid fa-mountain-city"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-slateDark mb-2">خبرة بالمنطقة الجنوبية</h3>
+                    <p class="text-slateDark/70 text-sm leading-relaxed">معرفة دقيقة بطبيعة التضاريس والأجواء في النماص وتقديم حلول عزل وبناء تناسبها تماماً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم "خدماتنا في المقاولات العامة" -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4 reveal">
+                <div>
+                    <span class="inline-block text-amberGold font-bold text-sm bg-cream px-4 py-1.5 rounded-full mb-3">حلول معمارية متكاملة</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slateDark">خدماتنا في المقاولات العامة</h2>
+                </div>
+                <p class="text-slateDark/70 max-w-md text-sm sm:text-base">
+                    ننفذ كافة أعمال البناء والتشييد والترميم بأعلى معايير الإتقان وبإشراف فني متخصص من الفكرة وحتى التسليم.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- خدمة 1 -->
+                <div class="group bg-creamLight rounded-3xl p-7 border border-cream hover:bg-slateDark hover:text-white transition-all duration-500 shadow-soft reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold text-white flex items-center justify-center text-2xl mb-6 shadow-gold">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-slateDark group-hover:text-white transition-colors">إنشاء المباني والفلل</h3>
+                    <p class="text-sm text-slateDark/75 group-hover:text-cream/85 leading-relaxed mb-6 transition-colors">
+                        بناء وتشييد الفلل السكنية، العمائر، والاستراحات وفق أحدث التصاميم المعمارية والمواصفات القياسية.
+                    </p>
+                    <a href="https://wa.me/966556567153?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D9%86%D9%8A%20%D9%88%D8%A7%D9%84%D9%81%D9%84%D9%84" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-amberGold">
+                        <span>اطلب استشارة</span>
+                        <i class="fa-solid fa-arrow-left transition-transform group-hover:-translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 2 -->
+                <div class="group bg-creamLight rounded-3xl p-7 border border-cream hover:bg-slateDark hover:text-white transition-all duration-500 shadow-soft reveal" style="transition-delay: 80ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold text-white flex items-center justify-center text-2xl mb-6 shadow-gold">
+                        <i class="fa-solid fa-paint-roller"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-slateDark group-hover:text-white transition-colors">الترميم والتشطيبات</h3>
+                    <p class="text-sm text-slateDark/75 group-hover:text-cream/85 leading-relaxed mb-6 transition-colors">
+                        تجديد وترميم المباني القائمة، تنفيذ أعمال الدهانات، الجبس، البلاط، والواجهات الداخلية والخارجية بدقة متناهية.
+                    </p>
+                    <a href="https://wa.me/966556567153?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-amberGold">
+                        <span>اطلب استشارة</span>
+                        <i class="fa-solid fa-arrow-left transition-transform group-hover:-translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 3 -->
+                <div class="group bg-creamLight rounded-3xl p-7 border border-cream hover:bg-slateDark hover:text-white transition-all duration-500 shadow-soft reveal" style="transition-delay: 160ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold text-white flex items-center justify-center text-2xl mb-6 shadow-gold">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-slateDark group-hover:text-white transition-colors">العظم والمفتاح</h3>
+                    <p class="text-sm text-slateDark/75 group-hover:text-cream/85 leading-relaxed mb-6 transition-colors">
+                        تنفيذ المشاريع بنظام العظم بالمواد أو بدون، ونظام تسليم المفتاح المتكامل بمرونة عالية تناسب ميزانيتك.
+                    </p>
+                    <a href="https://wa.me/966556567153?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%B8%D9%85%20%D8%A3%D9%88%20%D8%AA%D8%B3%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-amberGold">
+                        <span>اطلب استشارة</span>
+                        <i class="fa-solid fa-arrow-left transition-transform group-hover:-translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 4 -->
+                <div class="group bg-creamLight rounded-3xl p-7 border border-cream hover:bg-slateDark hover:text-white transition-all duration-500 shadow-soft reveal" style="transition-delay: 240ms;">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold text-white flex items-center justify-center text-2xl mb-6 shadow-gold">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl mb-3 text-slateDark group-hover:text-white transition-colors">الإشراف الهندسي</h3>
+                    <p class="text-sm text-slateDark/75 group-hover:text-cream/85 leading-relaxed mb-6 transition-colors">
+                        متابعة دقيقة لجميع مراحل التنفيذ والحدادة والصب والسباكة والكهرباء لضمان مطابقة المخططات الهندسية.
+                    </p>
+                    <a href="https://wa.me/966556567153?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B4%D8%B1%D8%A7%D9%81%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-amberGold">
+                        <span>اطلب استشارة</span>
+                        <i class="fa-solid fa-arrow-left transition-transform group-hover:-translate-x-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. قسم "سوق مواد البناء" -->
+    <section id="materials" class="py-20 bg-cream/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="inline-block text-slateDark font-bold text-sm bg-white px-4 py-1.5 rounded-full shadow-sm mb-3">متوفر لدينا مباشرة</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slateDark mb-4">سوق مواد البناء</h2>
+                <p class="text-slateDark/75 text-base leading-relaxed">
+                    نوفر جميع احتياجات مشروعك من مواد البناء والتأسيس والتشطيب بجودة مضمونة وتوصيل سريع داخل النماص وضواحيها.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- مادة 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-soft border border-white hover:shadow-card transition-all duration-300 reveal">
+                    <div class="h-44 bg-slateDark relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-slateDeep/90 to-slateDark/70"></div>
+                        <i class="fa-solid fa-cubes-stacked text-6xl text-amberGold/90 relative z-10"></i>
+                        <span class="absolute top-3 right-3 bg-white/15 backdrop-blur-md text-cream text-xs font-bold px-3 py-1 rounded-full z-10">التأسيس والهيكل</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-slateDark mb-2">الحديد والأسمنت</h3>
+                        <p class="text-sm text-slateDark/70 leading-relaxed mb-5">حديد تسليح معتمد بمختلف المقاسات، وأسمنت مقاوم وعادي من أفضل المصانع الوطنية.</p>
+                        <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D9%86%D8%AA" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-cream hover:bg-amberGold hover:text-white text-slateDark font-bold py-2.5 rounded-xl text-sm transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>استفسر عن الأسعار</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- مادة 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-soft border border-white hover:shadow-card transition-all duration-300 reveal" style="transition-delay: 80ms;">
+                    <div class="h-44 bg-slateDark relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-slateDeep/90 to-slateDark/70"></div>
+                        <i class="fa-solid fa-trowel-bricks text-6xl text-amberGold/90 relative z-10"></i>
+                        <span class="absolute top-3 right-3 bg-white/15 backdrop-blur-md text-cream text-xs font-bold px-3 py-1 rounded-full z-10">البناء والعزل</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-slateDark mb-2">البلوك والخرسانة</h3>
+                        <p class="text-sm text-slateDark/70 leading-relaxed mb-5">بلوك أسمنتي وبركاني ومعزول عالي الجودة، مع حلول وتوريد مواد الخرسانة والتأسيس.</p>
+                        <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%D9%84%D9%88%D9%83%20%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D8%B3%D8%A7%D9%86%D8%A9" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-cream hover:bg-amberGold hover:text-white text-slateDark font-bold py-2.5 rounded-xl text-sm transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>استفسر عن الأسعار</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- مادة 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-soft border border-white hover:shadow-card transition-all duration-300 reveal" style="transition-delay: 160ms;">
+                    <div class="h-44 bg-slateDark relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-slateDeep/90 to-slateDark/70"></div>
+                        <i class="fa-solid fa-faucet-drip text-6xl text-amberGold/90 relative z-10"></i>
+                        <span class="absolute top-3 right-3 bg-white/15 backdrop-blur-md text-cream text-xs font-bold px-3 py-1 rounded-full z-10">الحماية والتمديد</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-slateDark mb-2">مواد العزل والسباكة</h3>
+                        <p class="text-sm text-slateDark/70 leading-relaxed mb-5">عوازل مائية وحرارية للأسطح والخزانات، ومواسير ومستلزمات السباكة عالية التحمل.</p>
+                        <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D9%85%D9%88%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B2%D9%84%20%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%83%D8%A9" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-cream hover:bg-amberGold hover:text-white text-slateDark font-bold py-2.5 rounded-xl text-sm transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>استفسر عن الأسعار</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- مادة 4 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-soft border border-white hover:shadow-card transition-all duration-300 reveal" style="transition-delay: 240ms;">
+                    <div class="h-44 bg-slateDark relative flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-slateDeep/90 to-slateDark/70"></div>
+                        <i class="fa-solid fa-bolt text-6xl text-amberGold/90 relative z-10"></i>
+                        <span class="absolute top-3 right-3 bg-white/15 backdrop-blur-md text-cream text-xs font-bold px-3 py-1 rounded-full z-10">المراحل النهائية</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-slateDark mb-2">الكهرباء والتشطيبات</h3>
+                        <p class="text-sm text-slateDark/70 leading-relaxed mb-5">أسلاك، أفياش، لوحات توزيع، ومستلزمات التشطيب والدهانات بماركات موثوقة ومضمونة.</p>
+                        <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D9%85%D9%88%D8%A7%D8%AF%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-cream hover:bg-amberGold hover:text-white text-slateDark font-bold py-2.5 rounded-xl text-sm transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>استفسر عن الأسعار</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. قسم "آراء العملاء" (تقييم خرائط جوجل الحقيقي) -->
+    <section id="reviews" class="py-20 bg-slateDark text-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-72 h-72 bg-amberGold/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12 reveal">
+                <span class="inline-block text-amberGold font-bold text-sm bg-white/10 px-4 py-1.5 rounded-full mb-3">ثقة عملائنا</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold mb-3">تقييمنا على خرائط جوجل</h2>
+                <div class="flex items-center justify-center gap-2 text-amber-400 text-2xl mt-2">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="text-white font-heading font-bold text-2xl mr-2">5.0</span>
+                </div>
+            </div>
+
+            <!-- بطاقة المراجعة الحقيقية -->
+            <div class="bg-white/5 backdrop-blur-lg border border-white/15 rounded-3xl p-8 sm:p-10 max-w-2xl mx-auto text-center shadow-2xl reveal">
+                <i class="fa-solid fa-quote-right text-4xl text-amberGold/60 mb-4 block"></i>
+                <p class="font-heading text-2xl sm:text-3xl font-bold text-cream leading-relaxed mb-6">
+                    "تعامل طيب وصادقين"
+                </p>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-12 h-12 rounded-full bg-amberGold/20 text-amberGold flex items-center justify-center font-bold text-lg">
+                        A
+                    </div>
+                    <h4 class="font-bold text-white text-lg">Aboodykhoja Khoja</h4>
+                    <span class="text-xs text-cream/70 bg-white/10 px-3 py-1 rounded-full">مرشد محلي · تقييم موثق على خرائط جوجل</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. قسم "موقعنا وساعات العمل" + نموذج طلب عرض سعر تفاعلي عبر واتساب -->
+    <section id="contact" class="py-20 bg-creamLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- معلومات الموقع والاتصال -->
+                <div class="lg:col-span-5 reveal">
+                    <span class="inline-block text-amberGold font-bold text-sm bg-cream px-4 py-1.5 rounded-full mb-3">نسعد بخدمتكم</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slateDark mb-4">موقعنا وساعات العمل</h2>
+                    <p class="text-slateDark/75 text-base leading-relaxed mb-8">
+                        تفضل بزيارة مقر المؤسسة على طريق الملك فيصل في النماص، أو تواصل معنا مباشرة عبر الهاتف أو الواتساب لطلبات المقاولات وتوريد مواد البناء.
+                    </p>
+
+                    <div class="space-y-4">
+                        <!-- العنوان -->
+                        <div class="bg-white rounded-2xl p-5 shadow-soft border border-cream flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-cream text-amberGold flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slateDark">العنوان</h3>
+                                <p class="text-sm text-slateDark/80 mt-0.5">طريق الملك فيصل، النماص 67388</p>
+                                <p class="text-xs text-amberGold font-semibold mt-1" dir="ltr">Plus Code: 44X7+5M النماص</p>
+                            </div>
+                        </div>
+
+                        <!-- ساعات العمل -->
+                        <div class="bg-white rounded-2xl p-5 shadow-soft border border-cream flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-cream text-amberGold flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slateDark">أوقات العمل</h3>
+                                <p class="text-sm text-slateDark/80 mt-0.5">يفتح يوم الأحد عند الساعة 7:30 صباحاً</p>
+                                <span class="inline-block mt-1.5 text-xs bg-slateDark/10 text-slateDark px-2.5 py-0.5 rounded-full font-semibold">نرحب باستفساراتكم عبر الواتساب</span>
+                            </div>
+                        </div>
+
+                        <!-- الهاتف -->
+                        <div class="bg-white rounded-2xl p-5 shadow-soft border border-cream flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-cream text-amberGold flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slateDark">الهاتف والواتساب</h3>
+                                <a href="tel:0556567153" dir="ltr" class="text-lg font-bold text-slateDark hover:text-amberGold transition-colors block mt-0.5">055 656 7153</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- أزرار سريعة -->
+                    <div class="flex flex-wrap gap-3 mt-7">
+                        <a href="https://maps.google.com/?q=44X7%2B5M+النماص" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[180px] flex items-center justify-center gap-2 bg-slateDark hover:bg-slateDeep text-white font-bold py-3.5 px-5 rounded-xl transition-colors">
+                            <i class="fa-solid fa-map-location-dot text-amberGold"></i>
+                            <span>الاتجاهات عبر خرائط جوجل</span>
+                        </a>
+                        <a href="tel:0556567153" class="flex items-center justify-center gap-2 bg-cream hover:bg-amberGold hover:text-white text-slateDark font-bold py-3.5 px-6 rounded-xl transition-colors">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>اتصال مباشر</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- نموذج طلب عرض سعر يرسل مباشرة للواتساب -->
+                <div class="lg:col-span-7 reveal" style="transition-delay: 120ms;">
+                    <div class="bg-white rounded-3xl p-7 sm:p-10 shadow-card border border-cream">
+                        <h3 class="font-heading text-2xl font-extrabold text-slateDark mb-2">اطلب عرض سعر أو استفسار سريع</h3>
+                        <p class="text-sm text-slateDark/70 mb-7">أدخل تفاصيل طلبك وسيتم تجهيز رسالة واتساب جاهزة وإرسالها مباشرة إلى الرقم <span dir="ltr" class="font-bold text-slateDark">055 656 7153</span>.</p>
+
+                        <form id="quote-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-bold text-slateDark mb-2">الاسم الكريم *</label>
+                                    <input type="text" id="name" required placeholder="مثال: عبدالله الشهري" class="w-full px-4 py-3 rounded-xl bg-creamLight border border-cream focus:border-amberGold focus:ring-2 focus:ring-amberGold/20 outline-none transition-all text-slateDark">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-bold text-slateDark mb-2">رقم الجوال *</label>
+                                    <input type="tel" id="phone" required placeholder="05X XXX XXXX" dir="ltr" class="w-full px-4 py-3 rounded-xl bg-creamLight border border-cream focus:border-amberGold focus:ring-2 focus:ring-amberGold/20 outline-none transition-all text-slateDark text-right">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="service" class="block text-sm font-bold text-slateDark mb-2">نوع الطلب *</label>
+                                <select id="service" class="w-full px-4 py-3 rounded-xl bg-creamLight border border-cream focus:border-amberGold focus:ring-2 focus:ring-amberGold/20 outline-none transition-all text-slateDark">
+                                    <option value="إنشاء مباني وفلل">مقاولات - إنشاء مباني وفلل</option>
+                                    <option value="الترميم والتشطيبات">مقاولات - الترميم والتشطيبات</option>
+                                    <option value="العظم والمفتاح">مقاولات - العظم والمفتاح</option>
+                                    <option value="الإشراف الهندسي">مقاولات - الإشراف الهندسي</option>
+                                    <option value="توريد مواد بناء (حديد/أسمنت/بلوك)">سوق مواد البناء - حديد، أسمنت، بلوك</option>
+                                    <option value="مواد عزل وسباكة وكهرباء">سوق مواد البناء - عزل، سباكة، كهرباء</option>
+                                    <option value="استفسار عام">استفسار عام</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="details" class="block text-sm font-bold text-slateDark mb-2">تفاصيل المشروع أو المواد المطلوبة</label>
+                                <textarea id="details" rows="4" placeholder="اكتب تفاصيل موقعك أو الكميات المطلوبة..." class="w-full px-4 py-3 rounded-xl bg-creamLight border border-cream focus:border-amberGold focus:ring-2 focus:ring-amberGold/20 outline-none transition-all text-slateDark resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full flex items-center justify-center gap-2.5 bg-amberGold hover:bg-amberHover text-white font-bold py-4 rounded-xl shadow-gold transition-all duration-300 transform hover:-translate-y-0.5 text-base">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>إرسال الطلب عبر واتساب</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. تذييل الصفحة (Footer) -->
+    <footer class="bg-slateDeep text-cream/85 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-10 border-b border-white/10">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-amberGold flex items-center justify-center text-white">
+                        <i class="fa-solid fa-building text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-heading font-extrabold text-xl text-white">غيم السراه للمقاولات العامة</p>
+                        <p class="text-xs text-cream/70">مقاولات عامة وسوق مواد البناء — النماص</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold">
+                    <a href="#home" class="hover:text-amberGold transition-colors">الرئيسية</a>
+                    <a href="#services" class="hover:text-amberGold transition-colors">خدماتنا</a>
+                    <a href="#materials" class="hover:text-amberGold transition-colors">مواد البناء</a>
+                    <a href="#reviews" class="hover:text-amberGold transition-colors">آراء العملاء</a>
+                    <a href="#contact" class="hover:text-amberGold transition-colors">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/60">
+                <p>© <span id="year"></span> مؤسسة غيم السراه للمقاولات العامة. جميع الحقوق محفوظة.</p>
+                <p>طريق الملك فيصل، النماص 67388 | <span dir="ltr">055 656 7153</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر واتساب عائم (Floating WhatsApp Button) -->
+    <a href="https://wa.me/966556567153?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D8%BA%D9%8A%D9%85%20%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%87%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="whatsapp-pulse fixed bottom-6 left-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#1EBE5D] text-white rounded-full flex items-center justify-center shadow-2xl transition-transform duration-300 hover:scale-110">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- السكربت التفاعلي -->
+    <script>
+        // تحديث السنة تلقائياً في الفوتر
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // قائمة الجوال
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            } else {
+                menuIcon.classList.replace('fa-bars', 'fa-xmark');
+            }
+        });
+
+        // إغلاق قائمة الجوال عند النقر على رابط
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // تأثيرات الظهور عند التمرير (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        // إرسال نموذج طلب عرض السعر مباشرة إلى واتساب
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const service = document.getElementById('service').value;
+            const details = document.getElementById('details').value.trim();
+
+            const message = `السلام عليكم، مؤسسة غيم السراه للمقاولات العامة:\n` +
+                            `الاسم: ${name}\n` +
+                            `رقم الجوال: ${phone}\n` +
+                            `نوع الطلب: ${service}\n` +
+                            (details ? `التفاصيل: ${details}` : '');
+
+            const whatsappUrl = `https://wa.me/966556567153?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
